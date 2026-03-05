@@ -1,0 +1,106 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Layout */
+#app {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Typography */
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #3a86ff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #2b6bd1;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.login-form label {
+  font-weight: 500;
+}
+
+.login-form input {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.login-form input:focus {
+  outline: 2px solid #3a86ff;
+}
+
+/* Error message */
+.error-message {
+  color: #ff6b6b;
+  font-weight: 500;
+}
+
+/* Welcome page */
+.welcome-container {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.welcome-container h1 {
+  color: #3a86ff;
+}
+
+/* Light‑mode fallback */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  #app {
+    background: #f9f9f9;
+    color: #212529;
+  }
+
+  button {
+    background-color: #3a86ff;
+    color: #fff;
+  }
+}
